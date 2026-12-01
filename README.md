@@ -1,2 +1,5 @@
 # tensor-core
-Lightweight Java utilities and helpers (tensor-core)
+
+Lightweight `Java` utilities maintained by @ilhamvarga92.
+
+- Focus: Frontend architecture, accessible components, and smooth state machines.
